@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOD SOLDIERS TEAM GLOBAL | The World Shall Be Saved</title>
+
+    <!-- SEO & SOCIAL SHARING -->
+    <meta name="description" content="GST Global: A generation rising to fulfill the Great Commission with power and fire. Apostolic Mission established in 2009.">
+    <meta property="og:title" content="GOD SOLDIERS TEAM GLOBAL">
+    <meta property="og:description" content="The World Shall Be Saved. Join the Apostolic movement today.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1509024644558-2f56ce76c490?w=1200">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- External Assets -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="scroll-progress"></div>
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-overlay"></div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <i class="fas fa-times close-menu" onclick="toggleMobileMenu()"></i>
+        <a href="#home" onclick="toggleMobileMenu()">Home</a>
+        <a href="#story" onclick="toggleMobileMenu()">Our Story</a>
+        <a href="#founder" onclick="toggleMobileMenu()">Founder</a>
+        <a href="#counselling" onclick="toggleMobileMenu()">Counselling</a>
+        <a href="#missions" onclick="toggleMobileMenu()">Missions</a>
+        <a href="#blogs" onclick="toggleMobileMenu()">Blogs</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <a href="#" class="logo">GOD SOLDIERS TEAM <span>GLOBAL</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#story">Story</a>
+            <a href="#founder">Founder</a>
+            <a href="#counselling">Counselling</a>
+            <a href="#missions">Missions</a>
+            <a href="#blogs">Blogs</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div id="menuToggle" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero">
+        <div class="grid-floor" id="floor"></div>
+        <div class="hero-content" data-aos="zoom-out" data-aos-duration="1500">
+            <p class="hero-subtitle">EST. 2009 • DISCIPLESHIP MISSION</p>
+            <h1 class="display-text">THE WORLD<br>SHALL BE <span class="gold-gradient-text">SAVED</span></h1>
+            <p class="hero-description">We are the Soldiers of the Cross. A generation rising to fulfill the Great Commission with power and fire.</p>
+
+            <div class="btn-magnetic-wrap">
+                <a href="#contact" class="btn-brutal btn-magnetic">JOIN THE ARMY</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- STATS SECTION -->
+    <section id="stats-section" style="max-width: 1400px; margin: 0 auto; padding: 0 var(--space-lg);">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number counter" data-target="25">0</div>
+                <div class="stat-label">States Reached</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number counter" data-target="2009">0</div>
+                <div class="stat-label">Established</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number counter" data-target="10000">0</div>
+                <div class="stat-label">Souls Won</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number counter" data-target="10">0</div>
+                <div class="stat-label">Global Missions</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STORY SECTION -->
+    <section id="story" class="section-padding">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-2xl); align-items: center;">
+            <div data-aos="fade-right">
+                <span class="section-tag">Vision & Missions</span>
+                <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); font-family: 'Cinzel'; line-height: 1.2; margin-bottom: var(--space-lg);">"I Left the 99 for the One"</h2>
+                <p style="color: #aaa; font-size: var(--text-lg); margin-bottom: var(--space-md); line-height: 1.9;">
+                    In 2009, a missionary in South India cried out to God after walking all day to preach to only five people. That night, a vision shook his world. The Holy Spirit whispered: <strong style="color: var(--gold);">"The World Shall Be Saved."</strong>
+                </p>
+                <p style="color: #888; font-size: var(--text-base); line-height: 1.8;">
+                    Today, GST Global is a fire burning across nations, reaching the unreached with the uncompromised Gospel of Jesus Christ.
+                </p>
+            </div>
+            <div data-aos="zoom-in" style="position: relative;">
+                <div style="border: 2px solid var(--gold); border-radius: 25px; padding: var(--space-sm); transform: rotate(2deg); transition: transform 0.4s;" onmouseover="this.style.transform='rotate(0deg) scale(1.02)'" onmouseout="this.style.transform='rotate(2deg)'">
+                    <img src="images/Discipleship.jpeg" alt="The Lost Sheep - I Left the 99 for the One" style="width: 100%; border-radius: 20px; display: block;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section id="founder" class="section-padding">
+        <div class="founder-container" data-aos="fade-up">
+            <div class="founder-img-wrapper">
+                <img src="images/Dan.jpg" alt="K. Daniel Founder">
+            </div>
+            <h2 style="font-size: clamp(2rem, 5vw, 3rem); margin-bottom: var(--space-md);">Our Founder</h2>
+            <div class="divider-gold"></div>
+            <div class="founder-desc">
+                <p>K. Daniel is the founder of GOD SOLDIERS TEAM GLOBAL. He is an evangelist who has spent most of his ministry preaching the gospel in more than 25 states in India and globally. As a missionary, Daniel has led thousands of people to Christ face-to-face through open-air evangelistic campaigns in some of the most dangerous, difficult, and remote locations on earth.</p>
+                <p class="founder-quote">
+                    "God is working to create a community of redeemed people from every tribe, tongue and nation for His glory."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Voices of Disciples</span>
+            <h2>Soldier's Testimonials</h2>
+            <div class="divider-gold"></div>
+        </div>
+
+        <div class="swiper testimonials-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Srimati.jpeg" alt="Srimati Anicha Churin">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">In 2022, I met Pastor Israel Sagar when he preached at our church. Through Ecclesiastes 11:9-10, my life was transformed. I joined the ministry, letting go of many mistakes and sins. Despite my father's and sister's illnesses, I remained in the ministry, and God continues to guide me. No matter the difficulties, we must never leave the Lord but give Him the first place in our lives.</p>
+                            <span class="t-author">Srimati Anicha Churin</span>
+                            <span class="t-region">North-East Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Samuel.jpeg" alt="Samuel Raj">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">I was lost in addiction until GST Global visited my village. The power of the Cross broke my chains in one meeting. Today, I am a frontline soldier preaching the same freedom to others who are bound.</p>
+                            <span class="t-author">Samuel Raj</span>
+                            <span class="t-region">South India Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Shiloah.jpeg" alt="Bro Shiloah">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">Praise the Lord! I’m Shiloah, chosen by God for His purpose. Though I once wandered away, His unfailing grace brought me back to Him. By His grace, I have completed my Bachelor’s in Theology and am pursuing higher studies while leading the Southern Team of God’s Soldiers. My heart’s desire is to fulfill His purpose and serve Him faithfully all my life.</p>
+                            <span class="t-author">Bro Shiloah</span>
+                            <span class="t-region">South India Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Anurag.jpeg" alt="Bro. Anurag">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">My journey with God began before I was born—my mother dedicated me to His ministry while I was in her womb. In my teenage years, I drifted away, but Brother Daniel taught me about God and connected me to prayer groups. I fully surrendered and joined Bible college, where I received His anointing. Now, I am fully committed to His work.</p>
+                            <span class="t-author">Bro. Anurag</span>
+                            <span class="t-region">South India Missions Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Arjun.jpeg" alt="Ps. K Arjun">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">GST Global has given me a new lens through which to see the world. It is not just about religion; it's about a living fire and the salvation of souls. Every crusade, every prayer meeting transforms lives.</p>
+                            <span class="t-author">Ps. K Arjun.</span>
+                            <span class="t-region">Uttarakhand Mission Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Suresh.jpeg" alt="Bro. Suresh">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">Praise the Lord! 🙏 My name is Suresh, and I am a 3rd-year B.Tech student. Although I grew up attending church, I was involved in idol worship and sinful ways. I struggled with depression and even attempted suicide, but God protected me. During my darkest moments, Jesus spoke to me through His Word, reminding me that He died for my sins. That moment transformed my life, and I surrendered completely to Him. Through Daniel Brother and God's Soldier Team, I continue growing in God's Word. Today, my greatest desire is to share the Gospel and lead others to Jesus. Jesus is my Saviour and my future! ❤️</p>
+                            <span class="t-author">Bro. Suresh</span>
+                            <span class="t-region">South India Missions Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Jaspreet.jpeg" alt="Sis. Jaspreet">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">Praise the Lord! 🙏 My name is Jaspreet, and I am from Sri Ganganagar, Rajasthan. I accepted Jesus Christ on 7th October 2017, when my family was going through a difficult time because of my mother's spiritual struggles. As our family came to faith, my mother gradually recovered, strengthening our faith in God. Later, through Pr. Daniel Aneesh Raj Sir, I joined God's Soldier Team, where I learned to understand and practically apply God's Word. Today, I work as a nurse and actively share the Gospel with others. My desire is to serve people and bring more souls to Christ. All glory to God! ❤️✝️</p>
+                            <span class="t-author">Sis. Jaspreet</span>
+                            <span class="t-region">North India Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Mounika.jpeg" alt="Sis. Mounika">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">Praise the Lord! 🙏 My name is Mounika, daughter of Prasangi and Leya, from Prakasam District, Andhra Pradesh. Though I was born into a Christian family, my family was not spiritually committed. During a Bible study, I was deeply moved by Paul's decision to consider worldly things as loss for Christ. That day, I decided to live completely for God. I took baptism on 21st May 2022 and received Bible training in 2023. Today, I serve God by teaching Sunday school children. Since 2025, through Daniel Anna's daily online meetings, I have been growing stronger in God's Word and learning new spiritual truths. All glory to God! Amen! ❤️✝️</p>
+                            <span class="t-author">Sis. Mounika</span>
+                            <span class="t-region">South India Missions Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-slide">
+                        <div class="t-img-wrapper">
+                            <img src="images/Nikhitha.jpeg" alt="Sis. Nikhitha">
+                        </div>
+                        <div class="t-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="t-text">Praise the Lord! 🙌 My name is Nikhitha, and I am a 3rd-year Architecture student in Chennai. Once, I said I would never step into a church, but God had a different plan for my life. Through different people, He drew me closer to Him. Even when I felt alone, I continued praying and reading His Word. Later, through God's Soldier Team, under Daniel Anna's guidance, I began growing spiritually through daily Bible teachings. God transformed my fear, anger, and thinking. Today, my prayer is simple: "Lord, let Your will be done in my life." I will follow Jesus until the end! All glory to God! ❤️</p>
+                            <span class="t-author">Sis. Nikhitha</span>
+                            <span class="t-region">South India Team</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <!-- COUNSELLING SECTION -->
+    <section id="counselling" class="section-padding">
+        <div class="featured-mission" style="background-image: url('https://www.connectedwomen.co/wp-content/uploads/2017/03/The-Potential-Of-Connecting-With-People.gif');" data-aos="fade-up">
+            <span class="section-tag">Need Help?</span>
+            <h2>You're Not Alone</h2>
+            <p>Struggling with suicidal thoughts, anxiety, depression, or any psychological battle? Our trained counsellors are here to listen, pray, and guide you toward hope and healing through Christ.</p>
+            <a href="https://wa.me/919999999999?text=I%20want%20to%20join%20a%20Connect%20Group%20for%20prayer%20and%20fellowship" target="_blank" rel="noopener noreferrer" class="btn-brutal">Join a Group</a>
+        </div>
+    </section>
+
+    <!-- EVANGELISM BOOTCAMP -->
+    <section class="bootcamp-section" id="bootcamp" style="background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="bootcamp-content" data-aos="zoom-in">
+            <span class="section-tag">EVANGELISM BOOTCAMP</span>
+            <h2>OUTREACH MISSION</h2>
+            <p>We train what we believe are the most effective evangelists in the world. Enrol today and carry the fire to every corner of the earth.</p>
+            <a href="https://wa.me/919999999999?text=I%20want%20to%20enrol%20in%20the%20Evangelism%20Bootcamp" target="_blank" rel="noopener noreferrer" class="btn-brutal">Enrol in Bootcamp</a>
+        </div>
+    </section>
+
+    <!-- FEATURED MISSIONS (Disciple School) -->
+    <section id="school" class="section-padding">
+        <div class="featured-mission" style="background-image: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=80');" data-aos="fade-up">
+            <span class="section-tag">Armory</span>
+            <h2>Jesus Disciple School</h2>
+            <p>Training men and women to become spiritual warriors. Learn to walk in the Word and carry the fire through our intensive 3-month program covering theology, apologetics, and practical evangelism.</p>
+            <a href="javascript:void(0)" onclick="openPage('Disciple School', 'Our program is designed to strip away the distractions of the world and build a solid foundation of faith. We offer 3-month intensive training sessions covering theology, apologetics, and practical evangelism.')" class="btn-brutal">Program Info</a>
+        </div>
+    </section>
+
+    <!-- MISSIONS LIST (Horizontal Scroll Strip) -->
+    <section id="missions" class="section-padding" style="padding-top: var(--space-xl); padding-bottom: var(--space-xl);">
+        <div class="section-header" data-aos="fade-up" style="margin-bottom: var(--space-md);">
+            <span class="section-tag">Global Deployment</span>
+            <h2>Our Missions</h2>
+            <div class="divider-gold" style="margin: var(--space-sm) auto var(--space-md);"></div>
+        </div>
+
+        <div class="missions-strip-wrap" data-aos="fade-up">
+            <div class="missions-strip" id="missionsStrip">
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Outreach Mission</h3>
+                        <p>Enrol, Equip, Encourage. Offer your God-given talents back to Him.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Outreach Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1548625149-fc4a29cf7092?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Disciple School</h3>
+                        <p>All Night Prayers—desperate seeking of God's presence and power.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Disciple School')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus War Room Mission</h3>
+                        <p>Prayer Warriors 24/7—standing in the gap for nations and souls.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus War Room Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Hope Mission</h3>
+                        <p>Building the Body of Christ through Servant's Meet and leadership development.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Hope Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1509024644558-2f56ce76c490?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Faith Mission</h3>
+                        <p>Tracks & God's Word Distribution—spreading the Gospel in print.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Faith Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Shepherds Mission</h3>
+                        <p>Global Conferences—apostolic gatherings for fire and mass evangelism.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Shepherds Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Cross Mission</h3>
+                        <p>Raising a generation of fire-carriers from childhood.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Cross Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1548625149-fc4a29cf7092?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Children Mission</h3>
+                        <p>Training followers through Bible Study focused on carrying your cross daily.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Children Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Gospel Mission</h3>
+                        <p>Charity work—loving the least of these through practical support.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Gospel Mission')">View Gallery</button>
+                    </div>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-img" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="mission-info">
+                        <h3>Jesus Love Mission</h3>
+                        <p>Charity work—loving the least of these through practical support.</p>
+                        <button class="btn-gallery" onclick="openGallery('Jesus Love Mission')">View Gallery</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="strip-nav">
+                <button onclick="scrollMissions(-1)" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                <button onclick="scrollMissions(1)" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOGS SECTION -->
+    <section id="blogs" class="section-padding blogs-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Latest Updates</span>
+            <h2>Our Blogs</h2>
+            <div class="divider-gold"></div>
+        </div>
+
+        <div data-aos="fade-up" style="text-align: center; margin-bottom: var(--space-xl);">
+            <p style="color: #aaa; font-size: var(--text-lg); max-width: 700px; margin: 0 auto; line-height: 1.8;">
+                Read inspiring testimonies, teachings, and updates from our missions across the globe. Stay connected with what God is doing through GST Global.
+            </p>
+        </div>
+
+        <div class="blog-preview-grid" data-aos="fade-up">
+            <div class="blog-card">
+                <div class="blog-card-image"><i class="fas fa-blog"></i></div>
+                <div class="blog-card-content">
+                    <span class="date"><i class="far fa-calendar"></i> Latest Posts</span>
+                    <h3>Testimonies & Teachings</h3>
+                    <p>Read powerful stories of transformation and deep biblical teachings from our ministry.</p>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-card-image"><i class="fas fa-globe-asia"></i></div>
+                <div class="blog-card-content">
+                    <span class="date"><i class="far fa-calendar"></i> Mission Updates</span>
+                    <h3>Mission Field Reports</h3>
+                    <p>Follow our teams as they reach the unreached across India and beyond.</p>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-card-image"><i class="fas fa-fire"></i></div>
+                <div class="blog-card-content">
+                    <span class="date"><i class="far fa-calendar"></i> Weekly Devotionals</span>
+                    <h3>Fire & Word</h3>
+                    <p>Weekly devotionals to ignite your faith and draw you closer to God.</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-xl);" data-aos="fade-up">
+            <a href="https://god-soldiers-team-global.blogspot.com/" target="_blank" rel="noopener noreferrer" class="visit-blog-btn">
+                <i class="fab fa-blogger-b"></i> Visit Our Blog
+            </a>
+        </div>
+    </section>
+
+    <!-- BELIEFS (Compact Pills) -->
+    <section id="beliefs" class="section-padding">
+        <div class="section-header" data-aos="fade-up" style="margin-bottom: var(--space-md);">
+            <span class="section-tag">Foundation</span>
+            <h2>Our Core Beliefs</h2>
+            <div class="divider-gold" style="margin: var(--space-sm) auto var(--space-md);"></div>
+        </div>
+        <div class="beliefs-grid" data-aos="fade-up">
+            <div class="belief-item"><div class="belief-num">1</div><p>True Repentance</p></div>
+            <div class="belief-item"><div class="belief-num">2</div><p>Born Again Life</p></div>
+            <div class="belief-item"><div class="belief-num">3</div><p>Water Baptism</p></div>
+            <div class="belief-item"><div class="belief-num">4</div><p>One God</p></div>
+            <div class="belief-item"><div class="belief-num">5</div><p>The Father</p></div>
+            <div class="belief-item"><div class="belief-num">6</div><p>The Son</p></div>
+            <div class="belief-item"><div class="belief-num">7</div><p>The Holy Spirit</p></div>
+            <div class="belief-item"><div class="belief-num">8</div><p>Spirit Baptism</p></div>
+            <div class="belief-item"><div class="belief-num">9</div><p>Divine Healing</p></div>
+            <div class="belief-item"><div class="belief-num">10</div><p>Marriage & Sexuality</p></div>
+            <div class="belief-item"><div class="belief-num">11</div><p>Judgement</p></div>
+            <div class="belief-item"><div class="belief-num">12</div><p>Eternal Life</p></div>
+        </div>
+    </section>
+
+    <!-- ACCEPTING JESUS NOW -->
+    <section id="accept" class="section-padding">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">The Decision</span>
+            <h2>Accepting Jesus Now</h2>
+            <div class="divider-gold"></div>
+        </div>
+        <div class="faq-container" data-aos="fade-up">
+            <div class="faq-item" onclick="this.classList.toggle('active')">
+                <div class="faq-header">If Yes? <i class="fas fa-plus"></i></div>
+                <div class="faq-content">You are accepting love and eternal life. God works within you to renew your purpose and transform you from the inside out. This is the beginning of an incredible journey.</div>
+            </div>
+            <div class="faq-item" onclick="this.classList.toggle('active')">
+                <div class="faq-header">Who is Jesus Christ? <i class="fas fa-plus"></i></div>
+                <div class="faq-content">Jesus is the Son of God, the Savior of the world, who came in human form to demonstrate God's love and provide forgiveness for our sins through His sacrifice on the cross.</div>
+            </div>
+            <div
