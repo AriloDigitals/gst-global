@@ -484,4 +484,51 @@
                 <div class="faq-header">Who is Jesus Christ? <i class="fas fa-plus"></i></div>
                 <div class="faq-content">Jesus is the Son of God, the Savior of the world, who came in human form to demonstrate God's love and provide forgiveness for our sins through His sacrifice on the cross.</div>
             </div>
-            <div
+            <div class="faq-item" onclick="this.classList.toggle('active')">
+                <div class="faq-header">Why do we need Jesus? <i class="fas fa-plus"></i></div>
+                <div class="faq-content">He paid the penalty for our sins on the cross so that we would not have to. Through Him, we receive forgiveness, peace, purpose, and the promise of eternal life.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER WITH VIDEO BACKGROUND -->
+    <footer id="enlist-footer">
+        <div class="footer-overlay"></div>
+        <video id="footer-video" autoplay muted loop playsinline>
+            <source src="https://player.vimeo.com/external/494252666.hd.mp4?s=2f5c711797f619934376485038c9281a89667794&profile_id=175" type="video/mp4">
+        </video>
+        <div data-aos="fade-up" id="contact">
+            <h2>Join the Army</h2>
+            <p>The world is waiting for the manifestation of the Sons of God.</p>
+            <div class="btn-magnetic-wrap">
+                <a href="mailto:godsoldiersteam@gmail.com" class="btn-brutal btn-magnetic">Enlist Now</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@godsoldiersteam" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.instagram.com/godsoldiersteam" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/godsoldiersteam" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+            <p class="footer-copyright">© 2026 GST GLOBAL. DESIGNED WITH GLORY.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL OVERLAY -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
